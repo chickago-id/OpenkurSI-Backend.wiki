@@ -1,3 +1,3 @@
 Welcome to the OpenkurSI-Backend wiki!
 
-^_^
+[Ke Halaman Notes](../Developer-Note)
